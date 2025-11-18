@@ -1,0 +1,10 @@
+-- Bảng Orders gồm các cột: order_id, customer_id, order_date, total_amount
+create lt1.orders(
+	order_id serial primary key,
+	customer_id int ,
+	order_date date,
+	total_amount numeric(10,2)
+);
+
+create index idx_orders_customer_id()
+ON lt1.orders(customer_id);
